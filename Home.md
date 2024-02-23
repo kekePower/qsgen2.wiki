@@ -3,7 +3,7 @@ In time, this will be a comprehensive guide on how to use ```qsgen2```, how to c
 
 ### Planned documents
 
-* [Creating Themes](Creating Themes.md)
-* [What is QStags?](What is QStags.md)
-* [Setting up your site](Setting up your site.md)
+* [Creating Themes](Creating-Themes.md)
+* [What is QStags?](What-is-QStags.md)
+* [Setting up your site](Setting-up-your-site.md)
 
